@@ -1,0 +1,21 @@
+
+form button:hover{
+    scale: 0.97;
+}
+
+@media (max-width:600px){
+    .media {
+        display:flex;
+        flex-direction: column;
+        width: 100%;
+    }
+    .media div{
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    form button{
+        width: 35%;
+        margin: 5px auto;
+    }
+}
